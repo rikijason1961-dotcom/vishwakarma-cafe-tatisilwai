@@ -1,0 +1,7 @@
+{
+  "name": "Vishwakarma Computers",
+  "description": "A modern, responsive Cyber Café & Online Services portal for booking and tracking government and digital services.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
